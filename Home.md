@@ -1,3 +1,3 @@
 # Welcome to the comics-trip wiki!
 
-![test](https://media3.giphy.com/media/11UbnxBRDDCnqU/giphy.gif?cid=ecf05e479a91628442cbe7b6b05dcefe12c272b6ed25a779&rid=giphy.gif)
+![test](https://media1.giphy.com/media/hSvIJlprJ8Ji/giphy.gif?cid=ecf05e4718c2a0d1daa2df90944f9934d10f5650127c176f&rid=giphy.gif)
